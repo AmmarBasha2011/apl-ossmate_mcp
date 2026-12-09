@@ -1,0 +1,20 @@
+{
+  "name": "ossmate_mcp",
+  "package": "ossmate-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة ossmate_mcp — مكتبة ossmate_mcp للغة APL للغة APL",
+  "description": "مكتبة ossmate_mcp للغة APL. كلمات عربية للغة APL تلف حزمة ossmate_mcp.",
+  "entry": "ossmate_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ossmate-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ossmate_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ossmate_mcp"
+}
